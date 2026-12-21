@@ -1,0 +1,6 @@
+/.venv/
+.ipynb_checkpoints/
+__pycache__/
+/lab1/data/FashionMNIST/
+/lab1/data/*.pt
+/lab1/notebook/.runtime/
