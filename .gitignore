@@ -6,3 +6,6 @@ __pycache__/
 /lab1/notebook/.runtime/
 /lab2/data/cifar-10-python.tar.gz
 /lab2/data/cifar-10-batches-py/
+/lab2/data/torch/
+/lab2/data/cache/
+/lab2/runs/
