@@ -4,3 +4,5 @@ __pycache__/
 /lab1/data/FashionMNIST/
 /lab1/data/*.pt
 /lab1/notebook/.runtime/
+/lab2/data/cifar-10-python.tar.gz
+/lab2/data/cifar-10-batches-py/
