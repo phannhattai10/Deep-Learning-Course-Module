@@ -10,3 +10,6 @@ __pycache__/
 /lab2/data/cache/
 /lab2/runs/
 /lab3/data/rotten_tomatoes/
+/lab3/data/models/
+/lab3/data/cache/
+/lab3/checkpoints/
